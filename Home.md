@@ -1,6 +1,6 @@
 Welcome to the 3DViewer wiki!
 
-3DViewer is a simple application to view 3D models/figures from file type OBJ (.obj).
+3DViewer is a simple application to view 3D models/figures from file type OBJ (.obj) developed using Qt C++ framework.
 
 **How to run from the source code:**
 

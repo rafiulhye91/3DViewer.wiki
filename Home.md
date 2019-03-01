@@ -10,7 +10,7 @@ Welcome to the 3DViewer wiki!
 
 3. Build the Project and run it.
 
-**user Manual:**
+**User Manual:**
 
 1. When 3D viewer window pops up, select a .obj file. (Two sample files have been provided in 3DViewer/Sample-files/).
 2. Click View button and a new window will show the 3d model from the obj file.
